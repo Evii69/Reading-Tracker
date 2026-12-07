@@ -1,0 +1,47 @@
+Normaler Fall ----------------------------------------------------------------
+Enter your reading goal: 14
+Your reading goal is 14 books
+Enter how many books you read: 3
+Enter book title: the secret history
+Enter book title: six of crows
+Enter book title: fourth wing
+1. the secret history
+2. six of crows
+3. fourth wing
+Your Progress is: 21,43%
+you read 3 from 14 books this year
+
+Ziel übertroffen: ------------------------------------------------------------
+Enter your reading goal: 3
+Your reading goal is 3 books
+Enter how many books you read: 5
+Enter book title: fourth wing
+Enter book title: the secret history
+Enter book title: six of crows
+Enter book title: atmosphere
+Enter book title: haunting adeline
+1. fourth wing
+2. the secret history
+3. six of crows
+4. atmosphere
+5. haunting adeline
+Your Progress is: 166,67%
+you read 5 from 3 books this year
+
+ungültiges Leseziel (keine Zahl, negative Zahl) ------------------------------
+Enter your reading goal: abc
+Invalid input
+Enter your reading goal: xyz
+Invalid input
+Enter your reading goal:
+
+Leerer Buchtitel: -------------------------------------------------------------
+Enter your reading goal: 5
+Your reading goal is 5 books
+Enter how many books you read: 1
+Enter book title:
+Enter book title:
+Enter book title: fourth wing
+1. fourth wing
+Your Progress is: 20,00%
+you read 1 from 5 books this year
