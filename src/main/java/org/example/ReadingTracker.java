@@ -21,4 +21,13 @@ public class ReadingTracker {
     public double getProgress() {
         return (books.size() / (double) goal) * 100;
     }
+
+    public int getReadBooks() {
+        return books.size();
+    }
+
+    public int getGoal() {
+        return goal;
+    }
+
 }
