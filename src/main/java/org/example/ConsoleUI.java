@@ -47,4 +47,31 @@ public class ConsoleUI {
         System.out.println("you read " + tracker.getReadBooks() + " from " + tracker.getGoal() + " books this year");
     }
 
+    public void start(ReadingTracker tracker) {
+        boolean running = true;
+        while (running) {
+            System.out.println("Choose a option: ");
+            System.out.println("1. Add a book");
+            System.out.println("2. Show progress and books");
+            System.out.println("3. Exit");
+            int choice = getBookNumber("Your choice: ");
+            switch (choice) {
+                case 1:
+                    Book book = new Book(getBookTitle());
+                    tracker.addBook(book);
+                    break;
+                case 2:
+                    printSummary(tracker);
+                    break;
+                case 3:
+                    running = false;
+                    break;
+                default:
+                    System.out.println("Please choose 1, 2 or 3");
+
+            }
+        }
+    }
+
+
 }
